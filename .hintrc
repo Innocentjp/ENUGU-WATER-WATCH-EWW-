@@ -1,0 +1,31 @@
+{
+  "extends": [
+    "development"
+  ],
+  "hints": {
+    "compat-api/css": [
+      "default",
+      {
+        "ignore": [
+          "backdrop-filter",
+          "overscroll-behavior",
+          "overscroll-behavior: contain",
+          "-webkit-text-size-adjust",
+          "user-select"
+        ]
+      }
+    ],
+    "compat-api/html": [
+      "default",
+      {
+        "ignore": [
+          "meta[name=theme-color]"
+        ]
+      }
+    ],
+    "meta-viewport": "off",
+    "apple-touch-icons": "off",
+    "manifest-file-extension": "off",
+    "manifest-exists": "off"
+  }
+}

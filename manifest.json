@@ -1,0 +1,23 @@
+{
+  "name": "Enugu WaterWatch",
+  "short_name": "WaterWatch",
+  "description": "Track public water infrastructure and coordinate Smart Tanker Pooling across Enugu State.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0d9488",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "./img/icon.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./img/icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
